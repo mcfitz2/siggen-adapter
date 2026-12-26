@@ -1,0 +1,4 @@
+(sym_lib_table
+  (version 7)
+  (lib (name "siggen")(type "KiCad")(uri "${KIPRJMOD}/siggen.kicad_sym")(options "")(descr "Project symbols"))
+)
